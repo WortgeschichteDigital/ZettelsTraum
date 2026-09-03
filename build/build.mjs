@@ -287,7 +287,7 @@ const builder = {
 
           if (config.packageType === "appImage") {
             this.config.appImage = {
-              license: path.join(config.appDir, "LICENSE"),
+              license: path.join(config.appDir, "LICENSE.txt"),
             };
           } else {
             this.config[config.packageType] = {
@@ -321,7 +321,7 @@ const builder = {
 
           this.config[config.packageType] = {
             artifactName: "zettelstraum_${version}_${arch}.${ext}",
-            license: path.join(config.appDir, "LICENSE"),
+            license: path.join(config.appDir, "LICENSE.txt"),
             shortcutName: "Zettel’s Traum",
           };
         }
