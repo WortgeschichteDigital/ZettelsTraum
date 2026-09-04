@@ -377,7 +377,7 @@ execJob() {
 
     # Bereinigen
     while read f; do
-      if ! echo "$f" | egrep -q "(\.blockmap|changelog|-unpacked|\.yaml|\.yml|zettelstraum-(darwin|linux|win32)-x64)\$"; then
+      if ! echo "$f" | egrep -q "(\.blockmap|changelog|.icon-ico|-unpacked|\.yaml|\.yml|zettelstraum-(darwin|linux|win32)-x64)\$"; then
         continue
       fi
       rm -r "$f"
