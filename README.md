@@ -1,5 +1,11 @@
 # Zettel’s Traum
 
+**Wir sind umgezogen!**
+
+**→ [https://codeberg.org/WortgeschichteDigital/ZettelsTraum](https://codeberg.org/WortgeschichteDigital/ZettelsTraum)**
+
+---
+
 *Zettel’s Traum* ist die Wortkartei-App von *Wortgeschichte digital* ([WGd](https://adw-goe.de/forschung/weitere-forschungsprojekte/wortgeschichte-digital-teilprojekt-im-zdl/)), dem an der *Niedersächsischen Akademie der Wissenschaften zu Göttingen* ([NAWG](https://adw-goe.de/)) angesiedelten Teilprojekt des *Zentrums für digitale Lexikographie der deutschen Sprache* ([ZDL](https://www.zdl.org/)). WGd und das ZDL werden gefördert vom *Bundesministerium für Forschung, Technologie und Raumfahrt* ([BMFTR](https://www.bmftr.bund.de/)).
 
 Die im Projekt *Wortgeschichte digital* mithilfe von *Zettel’s Traum* verfassten Wortgeschichten werden auf der Homepage des ZDL publiziert: <a href="https://wortgeschichten.zdl.org/">wortgeschichten.zdl.org</a>.
